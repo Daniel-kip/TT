@@ -1,0 +1,132 @@
+# ═══════════════════════════════════════════════════════════════
+# CyberMind v2 — Advanced Configuration
+# ═══════════════════════════════════════════════════════════════
+
+# ── Base model for fine-tuning ────────────────────────────────
+# Options: "scratch" | "gpt2" | "gpt2-medium" | "mistralai/Mistral-7B-v0.1"
+# "scratch" = train the custom transformer from zero
+# Any HuggingFace model ID = fine-tune that model on your cyber data
+base_model: "gpt2"
+mode: "finetune"    # "scratch" | "finetune"
+
+# ── LoRA (Low-Rank Adaptation) ────────────────────────────────
+# Efficient fine-tuning: only trains small adapter matrices (~1% of params)
+# Set enabled: false to do full fine-tuning (needs more VRAM)
+lora:
+  enabled: true
+  r: 16                # Rank — higher = more capacity, more memory
+  alpha: 32            # Scaling factor (usually 2x rank)
+  dropout: 0.05
+  target_modules:      # Which layers to apply LoRA to
+    - "c_attn"         # GPT-2 attention projection (Q, K, V combined)
+    - "c_proj"         # GPT-2 output projection
+
+# ── Custom Transformer (used when mode: scratch) ─────────────
+transformer:
+  vocab_size: 32000
+  d_model: 512
+  n_heads: 8
+  n_layers: 8
+  d_ff: 2048
+  max_seq_len: 1024
+  dropout: 0.1
+  tie_weights: true    # Share embedding and output projection weights
+
+# ── Training ──────────────────────────────────────────────────
+training:
+  device: "auto"
+  seed: 42
+  precision: "fp16"    # "fp32" | "fp16" | "bf16" (bf16 needs Ampere+ GPU)
+
+  # Optimizer
+  optimizer: "adamw"
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  betas: [0.9, 0.95]
+  eps: 1.0e-8
+
+  # Schedule: "cosine" | "linear" | "constant"
+  lr_schedule: "cosine"
+  warmup_ratio: 0.05   # 5% of total steps used for warmup
+
+  # Batch / gradient
+  batch_size: 8
+  gradient_accumulation_steps: 4   # effective batch = batch_size * grad_accum
+  gradient_clip: 1.0
+  epochs: 3
+
+  # Evaluation & checkpointing
+  eval_steps: 200
+  save_steps: 500
+  logging_steps: 50
+  early_stopping_patience: 5      # Stop if val loss doesn't improve for N evals
+
+# ── Intrusion Detection Classifier ───────────────────────────
+classifier:
+  input_features: 41
+  hidden_layers: [512, 256, 128, 64]
+  num_classes: 5
+  dropout: 0.3
+  batch_norm: true
+  label_smoothing: 0.1   # Prevents overconfidence
+  class_weights: "balanced"  # Handle class imbalance automatically
+
+  training:
+    epochs: 100
+    batch_size: 512
+    learning_rate: 1.0e-3
+    weight_decay: 1.0e-4
+    cosine_schedule: true
+
+# ── Data ─────────────────────────────────────────────────────
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+  # Data sources
+  sources:
+    nvd_cves:
+      enabled: true
+      max_records: 5000     # Increase for production
+      start_year: 2020      # Only recent CVEs
+    mitre_attack:
+      enabled: true
+      include_subtechniques: true
+    secstack_exchange:
+      enabled: true
+      max_posts: 10000
+    synthetic_qa:
+      enabled: true
+    nsl_kdd:
+      enabled: true
+
+  # Text formatting
+  max_input_length: 512     # Question + context tokens
+  max_target_length: 512    # Answer tokens
+
+  # Splits
+  train_ratio: 0.90
+  val_ratio: 0.05
+  test_ratio: 0.05
+
+# ── Inference ────────────────────────────────────────────────
+inference:
+  max_new_tokens: 512
+  temperature: 0.7
+  top_p: 0.9             # Nucleus sampling
+  top_k: 50
+  repetition_penalty: 1.1
+  do_sample: true
+  # Set do_sample: false for deterministic/greedy decoding
+
+# ── Paths ─────────────────────────────────────────────────────
+paths:
+  checkpoints: "checkpoints"
+  logs: "logs"
+  cache: ".cache"          # HuggingFace model cache
+  outputs: "outputs"       # Evaluation results, generated samples
+
+# ── Evaluation ───────────────────────────────────────────────
+evaluation:
+  metrics: ["loss", "perplexity", "accuracy"]
+  generate_samples: 5     # Generate N samples during eval for inspection
