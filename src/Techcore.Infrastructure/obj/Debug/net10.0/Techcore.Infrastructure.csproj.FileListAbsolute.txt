@@ -1,0 +1,17 @@
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.Infrastructure.AssemblyInfo.cs
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\bin\Debug\net10.0\Techcore.Infrastructure.deps.json
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\bin\Debug\net10.0\Techcore.Infrastructure.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\bin\Debug\net10.0\Techcore.Infrastructure.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\bin\Debug\net10.0\Techcore.Application.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\bin\Debug\net10.0\Techcore.Core.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\bin\Debug\net10.0\Techcore.Core.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\bin\Debug\net10.0\Techcore.Application.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.FE463DD6.Up2Date
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.Infrastructure.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\refint\Techcore.Infrastructure.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\Techcore.Infrastructure.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Infrastructure\obj\Debug\net10.0\ref\Techcore.Infrastructure.dll

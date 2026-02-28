@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Techcore.Application\Techcore.Application.csproj" />
+    <ProjectReference Include="..\Techcore.Infrastructure\Techcore.Infrastructure.csproj" />
+    <ProjectReference Include="..\Techcore.Core\Techcore.Core.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

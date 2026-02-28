@@ -1,0 +1,15 @@
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\bin\Debug\net10.0\Techcore.Application.deps.json
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\bin\Debug\net10.0\Techcore.Application.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\bin\Debug\net10.0\Techcore.Application.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\bin\Debug\net10.0\Techcore.Core.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\bin\Debug\net10.0\Techcore.Core.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.Application.csproj.AssemblyReference.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.Application.AssemblyInfoInputs.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.Application.AssemblyInfo.cs
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.Application.csproj.CoreCompileInputs.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.68833C0C.Up2Date
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.Application.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\refint\Techcore.Application.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\Techcore.Application.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Application\obj\Debug\net10.0\ref\Techcore.Application.dll

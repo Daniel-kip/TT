@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Techcore.Api/Techcore.Api.csproj" />
+    <Project Path="src/Techcore.Application/Techcore.Application.csproj" />
+    <Project Path="src/Techcore.Core/Techcore.Core.csproj" />
+    <Project Path="src/Techcore.Infrastructure/Techcore.Infrastructure.csproj" />
+    <Project Path="src/Techcore.Web/Techcore.Web.csproj" />
+  </Folder>
+</Solution>

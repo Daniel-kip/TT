@@ -1,0 +1,6 @@
+@Techcore.Api_HostAddress = http://localhost:5152
+
+GET {{Techcore.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

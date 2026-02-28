@@ -1,0 +1,11 @@
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\bin\Debug\net10.0\Techcore.Core.deps.json
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\bin\Debug\net10.0\Techcore.Core.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\bin\Debug\net10.0\Techcore.Core.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\Techcore.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\Techcore.Core.AssemblyInfoInputs.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\Techcore.Core.AssemblyInfo.cs
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\Techcore.Core.csproj.CoreCompileInputs.cache
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\Techcore.Core.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\refint\Techcore.Core.dll
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\Techcore.Core.pdb
+C:\Users\otien\Desktop\Techcore\src\Techcore.Core\obj\Debug\net10.0\ref\Techcore.Core.dll
